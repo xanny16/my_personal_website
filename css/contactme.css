@@ -1,0 +1,210 @@
+
+/* CONTACT PAGE DESIGN */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #100D16;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+/* NAVIGATION */
+header {
+    padding: 22px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #100D16;
+    border-bottom: 1px solid #49345E;
+}
+
+.logo {
+    color: white;
+    font-size: 28px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.logo span {
+    color: #C5A3F5;
+}
+
+nav {
+    display: flex;
+    gap: 25px;
+}
+
+nav a {
+    color: #BDB4C9;
+    text-decoration: none;
+}
+
+nav a:hover,
+nav a.active {
+    color: #C5A3F5;
+}
+
+.menu-toggle {
+    display: none;
+}
+
+/* CONTACT PAGE */
+.page {
+    min-height: 85vh;
+    padding: 75px 10%;
+    background: radial-gradient(
+        circle at top left,
+        #39234F, #100D16 65%
+    );
+}
+
+.heading {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.heading h1 {
+    font-size: 45px;
+}
+
+.heading h1 span {
+    color: #C5A3F5;
+}
+
+.heading p {
+    color: #BDB4C9;
+    margin-top: 10px;
+}
+
+/* CONTACT CONTAINER */
+.contact-container {
+    max-width: 1000px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: 0.8fr 1.2fr;
+    gap: 30px;
+}
+
+/* CONTACT INFORMATION */
+.contact-info {
+    background: linear-gradient(
+        145deg, #493064, #21172F
+    );
+    padding: 40px 30px;
+    border-radius: 15px;
+    border: 1px solid #8956C8;
+}
+
+.contact-info h2 {
+    color: #C5A3F5;
+    font-size: 25px;
+    margin-bottom: 35px;
+}
+
+.contact-info p {
+    color: #E1D7ED;
+    margin-bottom: 30px;
+    line-height: 1.8;
+}
+
+/* CONTACT FORM */
+form {
+    background: #21172F;
+    padding: 35px;
+    border-radius: 15px;
+    border: 1px solid #49345E;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+input,
+textarea {
+    width: 100%;
+    padding: 15px;
+    background: #100D16;
+    border: 1px solid #49345E;
+    border-radius: 8px;
+    color: white;
+    font-size: 15px;
+    font-family: Arial, sans-serif;
+    outline: none;
+}
+
+input:focus,
+textarea:focus {
+    border-color: #C5A3F5;
+    box-shadow: 0 0 10px #8956C855;
+}
+
+input::placeholder,
+textarea::placeholder {
+    color: #A99BB9;
+}
+
+textarea {
+    resize: vertical;
+}
+
+form .btn {
+    padding: 13px;
+    background: #8956C8;
+    color: white;
+    border: 2px solid #8956C8;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+form .btn:hover {
+    background: transparent;
+    color: #C5A3F5;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 22px;
+    background: #08060C;
+    color: #BDB4C9;
+}
+
+/* RESPONSIVE */
+@media(max-width: 850px) {
+
+    header {
+        flex-wrap: wrap;
+    }
+
+    nav {
+        display: none;
+        width: 100%;
+        flex-direction: column;
+        padding-top: 20px;
+    }
+
+    nav.show {
+        display: flex;
+    }
+
+    .menu-toggle {
+        display: block;
+        background: none;
+        border: none;
+        color: white;
+        font-size: 25px;
+    }
+
+    .contact-container {
+        grid-template-columns: 1fr;
+    }
+
+    .page {
+        padding: 60px 7%;
+    }
+}

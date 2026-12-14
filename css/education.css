@@ -1,0 +1,193 @@
+
+/* EDUCATION DESIGN */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #100D16;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+/* NAVIGATION */
+header {
+    padding: 22px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #100D16;
+    border-bottom: 1px solid #49345E;
+}
+
+.logo {
+    color: white;
+    font-size: 28px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.logo span {
+    color: #C5A3F5;
+}
+
+nav {
+    display: flex;
+    gap: 25px;
+}
+
+nav a {
+    color: #BDB4C9;
+    text-decoration: none;
+}
+
+nav a:hover,
+nav a.active {
+    color: #C5A3F5;
+}
+
+.menu-toggle {
+    display: none;
+}
+
+/* PAGE BACKGROUND */
+.page {
+    min-height: 85vh;
+    padding: 75px 10%;
+    background: radial-gradient(
+        circle at top right,
+        #39234F, #100D16 60%
+    );
+}
+
+.heading {
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.heading h1 {
+    font-size: 45px;
+}
+
+.heading h1 span {
+    color: #C5A3F5;
+}
+
+.heading p {
+    color: #BDB4C9;
+    margin-top: 10px;
+}
+
+/* EDUCATION CARDS */
+.education-container {
+    max-width: 850px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    position: relative;
+}
+
+.education-card {
+    position: relative;
+    padding: 35px;
+    background: #21172F;
+    border-radius: 15px;
+    border-left: 6px solid #8956C8;
+    box-shadow: 0 10px 30px #00000040;
+    transition: 0.3s;
+}
+
+.education-card:hover {
+    transform: translateX(10px);
+    background: #30203F;
+}
+
+.education-card h3 {
+    color: #C5A3F5;
+    font-size: 14px;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+
+.education-card h2 {
+    font-size: 25px;
+    margin-bottom: 15px;
+}
+
+.education-card p {
+    color: #BDB4C9;
+    line-height: 1.8;
+    margin-bottom: 8px;
+}
+
+.education-card .result {
+    color: #C5A3F5;
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+/* FUTURE GOAL */
+.education-note {
+    max-width: 850px;
+    margin: 45px auto 0;
+    padding: 35px;
+    text-align: center;
+    background: linear-gradient(
+        135deg, #493064, #21172F
+    );
+    border: 1px solid #8956C8;
+    border-radius: 15px;
+}
+
+.education-note h2 {
+    color: #C5A3F5;
+    margin-bottom: 15px;
+}
+
+.education-note p {
+    color: #E1D7ED;
+    line-height: 1.8;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 22px;
+    background: #08060C;
+    color: #BDB4C9;
+}
+
+/* RESPONSIVE */
+@media(max-width: 850px) {
+
+    header {
+        flex-wrap: wrap;
+    }
+
+    nav {
+        display: none;
+        width: 100%;
+        flex-direction: column;
+        padding-top: 20px;
+    }
+
+    nav.show {
+        display: flex;
+    }
+
+    .menu-toggle {
+        display: block;
+        background: none;
+        border: none;
+        color: white;
+        font-size: 25px;
+    }
+
+    .page {
+        padding: 60px 7%;
+    }
+}

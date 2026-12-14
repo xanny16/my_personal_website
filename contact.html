@@ -1,0 +1,73 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Me | Muhammad Ammar</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="css/contactme.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+<header>
+    <a href="index.html" class="logo">My personal Website<span></span></a>
+    <button class="menu-toggle" id="menuToggle">☰</button>
+    <nav id="navbar">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Me</a></li>
+        <li><a href="education.html">Education</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="contactme.html" class="active">Contact Me</a></li>
+    </nav>
+</header>
+
+<main class="page">
+    <div class="heading">
+        <h1>Contact <span>Me</span></h1>
+        <p>Feel free to get in touch with me</p>
+    </div>
+
+    <div class="contact-container">
+
+        <div class="contact-info">
+            <h2>Contact Information</h2>
+
+            <p><strong>Email:</strong><br>
+            muhdammar1680@gmail.com</p>
+
+            <p><strong>TikTok:</strong><br>
+            @mvrskii</p>
+
+            <p><strong>Instagram:</strong><br>
+            @mvrskii</p>
+        </div>
+
+        <form id="contactForm">
+
+            <input type="text" id="name"
+                   placeholder="Your Name" required>
+
+            <input type="email" id="email"
+                   placeholder="Your Email" required>
+
+            <textarea id="message"
+                      placeholder="Your Message"
+                      rows="6" required></textarea>
+
+            <button type="submit" class="btn">
+                Send Message
+            </button>
+
+        </form>
+
+    </div>
+</main>
+
+<footer>
+    <p>© <span id="year"></span> Muhammad Ammar. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
